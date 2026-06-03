@@ -1,0 +1,6 @@
+{
+  "name": "جينو للحضور",
+  "description": "نظام ذكي لإدارة حضور الطلاب والدورات التدريبية باستخدام رموز الاستجابة السريعة QR Code دون الحاجة إلى الإنترنت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
